@@ -8,6 +8,9 @@
     "eject": "expo eject"
   },
   "dependencies": {
+    "@eduplayorg/sdk-react-native": "file:/home/lloydho/eduplay/sdk/react-native",
+    "@eduplayorg/sdk-core": "file:/home/lloydho/eduplay/sdk/core",
+    "react-native-webview": "13.6.4",
     "@react-native-community/masked-view": "0.1.10",
     "angle-normals": "^1.0.0",
     "art": "^0.10.1",

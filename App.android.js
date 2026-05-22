@@ -2,6 +2,10 @@ import React, { Component } from "react";
 import { View, Modal } from "react-native";
 import CloseButton from "./app/table-of-contents/closeButton";
 import EStyleSheet from "react-native-extended-stylesheet";
+// EduPlay Track J: the fullscreen WebView host for the educational ad-break.
+// Mounted once at app root; EduPlayAd.show() (fired from the game-engine demo's
+// MoveFinger system) drives it. See docs/integrations/rn-game-engine.md.
+import { EduPlayAdModal } from "@eduplayorg/sdk-react-native";
 
 import TableOfContents from "./app/table-of-contents";
 import TouchChapter from "./app/touch-events";
@@ -65,6 +69,9 @@ export default class App extends Component {
 
           <CloseButton onPress={this.unMountScene} />
         </Modal>
+        {/* EduPlay Track J: mounted once, outside the scene Modal so the
+            educational break can present over any chapter. */}
+        <EduPlayAdModal />
       </View>
     );
   }
